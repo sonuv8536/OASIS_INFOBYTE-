@@ -1,0 +1,107 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Landing Page</title>
+  <style>
+    body {
+      margin: 0;
+      font-family: Arial, sans-serif;
+    }
+    header {
+      background: #333;
+      color: white;
+      padding: 15px;
+      text-align: center;
+    }
+    nav a {
+      color: white;
+      margin: 0 10px;
+      text-decoration: none;
+    }
+    .hero {
+      background: #f4f4f4;
+      text-align: center;
+      padding: 80px 20px;
+    }
+    .hero h1 {
+      font-size: 2.5rem;
+    }
+    .hero button {
+      padding: 10px 20px;
+      margin-top: 20px;
+      background: #333;
+      color: white;
+      border: none;
+      cursor: pointer;
+    }
+    .features {
+      display: flex;
+      justify-content: space-around;
+      padding: 40px 20px;
+    }
+    .feature-box {
+      width: 30%;
+      background: #eaeaea;
+      padding: 20px;
+      border-radius: 8px;
+      text-align: center;
+    }
+    footer {
+      background: #333;
+      color: white;
+      text-align: center;
+      padding: 15px;
+    }
+    /* Responsive Design */
+    @media(max-width: 768px) {
+      .features {
+        flex-direction: column;
+        align-items: center;
+      }
+      .feature-box {
+        width: 80%;
+        margin-bottom: 20px;
+      }
+    }
+  </style>
+</head>
+<body>
+
+  <header>
+    <h2>My Landing Page</h2>
+      <nav>
+      <a href="#">Home</a>
+      <a href="#">Features</a>
+      <a href="#">Contact</a>
+    </nav>
+  </header>
+
+  <section class="hero">
+    <h1>Welcome to My Page</h1>
+    <p>Web pages with HTML & CSS.</p>
+     
+  </section>
+
+  <section class="features">
+    <div class="feature-box">
+      <h3><b>Fast</b></h3>
+      <p>Quick loading & Optimization </p>
+    </div>
+    <div class="feature-box">
+      <h3><b>Responsive</b></h3>
+      <p>Works perfectly on devices.</p>
+    </div>
+    <div class="feature-box">
+      <h3><b>Creative</b></h3>
+      <p>Customizable layouts and styles.</p>
+    </div>
+  </section>
+
+  <footer>
+    <p>&copy; 2025 My Landing Page</p>
+  </footer>
+
+</body>
+</html>
